@@ -1,0 +1,14 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Groceries inside cart -->
+    <path android:fillColor="#F59E0B" android:pathData="M42,36h10v12h-10z" />
+    <path android:fillColor="#EF4444" android:pathData="M56,33h12v15h-12z" />
+    <path android:fillColor="#3B82F6" android:pathData="M49,29h8v19h-8z" />
+    <!-- Shopping cart body -->
+    <path
+        android:fillColor="#16A34A"
+        android:pathData="M28,34h6l5,26h32l6,-20H37l-1,-6H28zM44,66a5,5 0,1 0,0.01 0zM66,66a5,5 0,1 0,0.01 0z" />
+</vector>
